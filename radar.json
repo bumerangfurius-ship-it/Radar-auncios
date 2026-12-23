@@ -162,6 +162,116 @@
    "updatedAt": "2026-12-23T17:50:00.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/gafa-de-sol-senora/rayban-erika-rb4171_CC076_E491633-0_0.jpg?d=large"
   },
+  "sp-20": {
+   "name": "Mini PC HP EliteDesk 800 G5 (i5-9500, 16 GB, 256 GB)",
+   "cat": "Informática",
+   "platform": "Stock PC",
+   "url": "https://stockpcxativa.es/producto/20-mini-pc-hp-elitedesk-800-g5-i5-9500-16gb-ssd-256gb",
+   "price": 260,
+   "ship": 0,
+   "units": 1,
+   "cond": "Reacondicionado",
+   "desc": "Stock PC, en Xàtiva. Reacondicionado, con Windows 11 Pro. 2 unidades disponibles. 12 meses de garantía. Recogida gratis.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 374.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: el más barato de 2",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC040_E571231_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 380.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: la otra unidad",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC040_E571423_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2: 374,95 € y 380,95 €.",
+   "risks": [
+    "El envío a casa cuesta 8 €; la recogida es gratis.",
+    "Comprueba en la tienda que arranca y que Windows está activado.",
+    "Cash Converters no dice qué procesador llevan los suyos: puede que no sean iguales.",
+    "Pide una factura o tique: sin él no puedes usar los 12 meses de garantía."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 260,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Xàtiva"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:50:00.000Z",
+   "createdAt": "2026-12-23T19:50:00.000Z",
+   "updatedAt": "2026-12-23T19:50:00.000Z",
+   "photoUrl": "https://stockpcxativa.es/uploads/products/prod_6ace5dddd236f9.90075940.jpg"
+  },
+  "sp-4": {
+   "name": "Dell OptiPlex 7070 (i5-9500, 8 GB, SSD 256 GB + HDD 500 GB)",
+   "cat": "Informática",
+   "platform": "Stock PC",
+   "url": "https://stockpcxativa.es/producto/4-dell-optiplex-7070",
+   "price": 250,
+   "ship": 0,
+   "units": 1,
+   "cond": "Reacondicionado",
+   "desc": "Stock PC, en Xàtiva. Reacondicionado. 6 unidades disponibles. 12 meses de garantía. Recogida gratis.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 344.45,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: uno de 2",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC076_E484509_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 344.45,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: la otra unidad",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC076_E484418_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2, las dos a 344,45 €.",
+   "risks": [
+    "El envío a casa cuesta 8 €; la recogida es gratis.",
+    "Comprueba en la tienda que arranca y que Windows está activado.",
+    "Cash Converters no dice qué procesador llevan los suyos: puede que no sean iguales.",
+    "Pide una factura o tique: sin él no puedes usar los 12 meses de garantía."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 250,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Xàtiva"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:50:00.000Z",
+   "createdAt": "2026-12-23T19:50:00.000Z",
+   "updatedAt": "2026-12-23T19:50:00.000Z",
+   "photoUrl": "https://stockpcxativa.es/uploads/products/optiplex7070.jpg"
+  },
   "ef-169051": {
    "name": "Gran Turismo 7 (PS5), sin carátula",
    "cat": "Juegos",
@@ -251,6 +361,182 @@
    "createdAt": "2026-12-23T19:30:00.000Z",
    "updatedAt": "2026-12-23T19:30:00.000Z",
    "photoUrl": "https://www.enefectivo.es/312233-product_main/9-9-80072-videojuego-xbox-360-mafia-ii.jpg"
+  },
+  "ef-176468": {
+   "name": "Auriculares OneOdio A71, con cable",
+   "cat": "Sonido",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/auriculares/176468-9-9-80877-auriculares-oneodio-a71.html",
+   "price": 13.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Gandía. Con su cable rizado. La tienda anota «Detalles de uso». 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 22.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: uno en estado «Bueno»",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/oneodio/a71/?firstProduct=CC063_E740709_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 47.99,
+     "seen": "2026-12-23",
+     "title": "PcComponentes: nuevo, en color plata (visto en Geeknetic)",
+     "url": "https://www.geeknetic.es/comparador-precios/auriculares-oneodio-fusion-a71-con-cable-monitorizacion-conector-635-mm-y-35-mm-plateados/comprar/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene uno por 22,95 €, en estado «Bueno».",
+   "risks": [
+    "Con envío (11,75 €) pierdes dinero: solo sirve si lo recoges.",
+    "No compensa un viaje solo para esto: cógelo si ya vas a Gandía.",
+    "Pruébalos en la tienda: que suenen los dos lados.",
+    "Solo está comparado con una unidad usada."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 13.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Gandía"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:50:00.000Z",
+   "createdAt": "2026-12-23T19:50:00.000Z",
+   "updatedAt": "2026-12-23T19:50:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/319893-product_main/9-9-80877-auriculares-oneodio-a71.jpg"
+  },
+  "ef-335406": {
+   "name": "Amoladora Einhell TC-AG 125/850",
+   "cat": "Herramientas",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/radial/335406-8-8-83568-radial-einhell-tc-ag125850.html",
+   "price": 19.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Elda. Con la protección del disco puesta. La tienda anota «Signos de uso». 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 45.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: la más barata de 2",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/einhell/tc-ag-125%2F850/?firstProduct=CC044_E594792_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 59.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: la otra unidad",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/einhell/tc-ag-125%2F850/?firstProduct=CC065_E536300_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 50.04,
+     "seen": "2026-12-23",
+     "title": "PcComponentes: nueva",
+     "url": "https://www.pccomponentes.com/einhell-tc-ag-125-amoladora-angular-850w"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 en estado «Bueno»: 45,95 € y 59,95 €. Nueva cuesta 50,04 €.",
+   "risks": [
+    "Con envío (11,75 €) casi no ganas: solo compensa si la recoges.",
+    "No compensa un viaje solo para esto: cógela si ya vas a Elda.",
+    "No se ve la empuñadura lateral en las fotos: pregunta por ella.",
+    "Pruébala en la tienda: que arranque, no vibre y no eche chispas.",
+    "Nueva cuesta unos 50 €: no pidas más de 35 o 40 €."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 19.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Elda"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:50:00.000Z",
+   "createdAt": "2026-12-23T19:50:00.000Z",
+   "updatedAt": "2026-12-23T19:50:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/337707-product_main/8-8-83568-radial-einhell-tc-ag125850.jpg"
+  },
+  "ef-335823": {
+   "name": "Auriculares Logitech Astro A30, con estuche",
+   "cat": "Sonido",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/diadema/335823-9-9-81844-auriculares-diadema-astro-a30.html",
+   "price": 59.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Gandía. En las fotos se ven los auriculares, el estuche, el receptor USB y dos cables. La tienda anota «Uso normal». 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 107.15,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: uno con caja, estado «Perfecto»",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/logitech/astro-a30/?firstProduct=CC012_E902777_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 189,
+     "seen": "2026-12-23",
+     "title": "MediaMarkt: nuevo, versión de PlayStation",
+     "url": "https://www.mediamarkt.es/es/product/_auriculares-gaming-logitech-g-astro-a30-bluetooth-27h-de-bateria-microfono-desmontable-compatible-con-playstation-4-y-5-pcmovil-azul-1540591.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene uno por 107,15 €, con caja y en estado «Perfecto». Reacondicionados en Back Market desde 177 €.",
+   "risks": [
+    "No se ve el micrófono desmontable en las fotos: pregunta por él antes de comprar. Sin micro valen menos.",
+    "Pruébalos en la tienda: sonido, Bluetooth, carga y receptor USB.",
+    "Pregunta si el receptor es de PlayStation o de Xbox y dilo en tu anuncio.",
+    "El precio de Cash Converters es de uno con caja: pide algo menos por estos.",
+    "El envío a casa cuesta 7 €."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 59.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Gandía"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:50:00.000Z",
+   "createdAt": "2026-12-23T19:50:00.000Z",
+   "updatedAt": "2026-12-23T19:50:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/332792-product_main/9-9-81844-auriculares-diadema-astro-a30.jpg"
   },
   "ef-337662": {
    "name": "The Last of Us Parte II (PS4), completo",
