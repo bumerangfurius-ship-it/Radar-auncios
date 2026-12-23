@@ -1,0 +1,458 @@
+{
+ "app": "reventa-radar",
+ "v": 1,
+ "radar": {
+  "cash-cc010-e734567": {
+   "name": "Animal Crossing: Let’s Go to the City (Wii Selects)",
+   "cat": "Juegos",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-wii/juegos/animal-crosing%3A-let%27s-go-to-the-city-wii/?firstProduct=CC010_E734567_0",
+   "price": 8.05,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Madrid. Con caja y disco; en español. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 17.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otros 10 iguales",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-wii/juegos/animal-crosing%3A-let%27s-go-to-the-city-wii/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Los demás van de 14,95 a 23,94 €.",
+   "risks": [
+    "La ganancia son pocos euros: el envío a domicilio se la come.",
+    "CeX no tiene un precio actual con el que comparar.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 8.05,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/juego-wii/animal-crossing-lets-go-to-the-city-selects-wii_CC010_E734567-0_0.jpg?d=large"
+  },
+  "cash-cc027-e574161": {
+   "name": "Pokémon Diamante (DS), solo cartucho",
+   "cat": "Juegos",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/pokemon-diamante-nds/?firstProduct=CC027_E574161_0",
+   "price": 28.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Albacete. Cartucho español, sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 46.94,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otros 5 cartuchos sueltos",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/pokemon-diamante-nds/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Los demás cartuchos sueltos van de 40,95 a 64,94 €.",
+   "risks": [
+    "Hay copias falsas de este juego: compruébalo en una consola al recibirlo.",
+    "CeX no tiene un precio actual con el que comparar.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 28.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/juego-nintendo-ds/pokemon-diamante-nds_CC027_E574161-0_0.jpg?d=large"
+  },
+  "cash-cc036-e665564": {
+   "name": "Mando Hori Horipad azul para Switch, con cable",
+   "cat": "Accesorios de consola",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/mandos/horipad-nsw-001/?firstProduct=CC036_E665564_0",
+   "price": 8.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Valladolid. Sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 19.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otros 8 usados",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/mandos/horipad-nsw-001/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Los demás van de 15,43 a 24,95 €.",
+   "risks": [
+    "La ganancia son pocos euros: el envío a domicilio se la come.",
+    "Prueba los dos sticks al recibirlo.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 8.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/mando-pro-controller/hori-horipad-nsw-001_CC036_E665564-0_0.jpg?d=large"
+  },
+  "cash-cc044-e594377": {
+   "name": "Game Boy Advance SP plateada",
+   "cat": "Consolas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/gameboy/consolas/game-boy-advance-sp/?firstProduct=CC044_E594377_0",
+   "price": 68.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Málaga. Sin cargador ni caja. 3 años de garantía, 14 días para devolver y envío gratis desde 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 95,
+     "seen": "2026-12-23",
+     "title": "CeX vende: Gameboy Advance SP AGS-001, Plata, Rebajada",
+     "url": "https://es.webuy.com/product-detail/?id=SNINGBACSPCS003"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 104.68,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otras 10 usadas",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/gameboy/consolas/game-boy-advance-sp/"
+    },
+    {
+     "by": "claude",
+     "kind": "recompra",
+     "ok": true,
+     "price": 41,
+     "seen": "2026-12-23",
+     "title": "CeX te paga en efectivo (Rebajada)",
+     "url": "https://es.webuy.com/product-detail/?id=SNINGBACSPCS003"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Las demás usadas de Cash Converters van de 84,95 a 141,95 €.",
+   "risks": [
+    "No trae cargador: hay que comprarlo o decirlo en el anuncio.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 68.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T15:04:00.000Z",
+   "updatedAt": "2026-12-23T15:04:00.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/consola-gameboy/nintendo-game-boy-advance-sp_CC044_E594377-0_0.jpg?d=large"
+  },
+  "cash-cc057-e415769": {
+   "name": "Inazuma Eleven (DS), solo cartucho",
+   "cat": "Juegos",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/?firstProduct=CC057_E415769_0",
+   "price": 14.8,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Madrid. Cartucho español, sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 22.45,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otros 6 cartuchos sueltos",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Los demás cartuchos sueltos van de 15,95 a 26,95 €.",
+   "risks": [
+    "Hay otros tres cartuchos entre 15,95 y 18,95 €: compiten contigo.",
+    "La ganancia son pocos euros: el envío a domicilio se la come.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 14.8,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/juego-nintendo-ds/inazuma-eleven-nds_CC057_E415769-0_0.jpg?d=large"
+  },
+  "cash-cc057-e422228": {
+   "name": "Nintendo 3DS negra",
+   "cat": "Consolas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-3ds/consola/3ds/?firstProduct=CC057_E422228_0",
+   "price": 108.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Incluye cargador y lápiz, sin caja ni tarjeta SD. En las fotos se ve encendida y con poco uso. 3 años de garantía, 14 días para devolver y envío gratis desde 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 165,
+     "seen": "2026-12-23",
+     "title": "CeX vende: Nintendo 3DS Negro Cosmo, Rebajada",
+     "url": "https://es.webuy.com/product-detail/?id=S3DSIN3DSNEG1C"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 161.9,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: precio central de otras 11 usadas",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-3ds/consola/3ds/"
+    },
+    {
+     "by": "claude",
+     "kind": "recompra",
+     "ok": true,
+     "price": 72,
+     "seen": "2026-12-23",
+     "title": "CeX te paga en efectivo (Rebajada)",
+     "url": "https://es.webuy.com/product-detail/?id=S3DSIN3DSNEG1C"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Hay otra igual de barata en Sevilla, a 109,94 €, con peor aspecto en las fotos. Las demás usadas van de 126,95 a 180 €.",
+   "risks": [
+    "Si no se vende, CeX pagaría unos 72 €: perderías unos 37 €.",
+    "Solo hay una unidad: puede venderse antes.",
+    "Pruébala nada más llegar: tienes 14 días para devolverla."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 108.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T15:05:00.000Z",
+   "updatedAt": "2026-12-23T15:05:00.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/nintendo-2ds-3ds/nintendo-3ds_CC057_E422228-0_0.jpg?d=large"
+  },
+  "cash-cc062-e603978": {
+   "name": "EA Sports FC 26 (Switch), solo cartucho",
+   "cat": "Juegos",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/juegos/ea-sports-fc26-n-switch/?firstProduct=CC062_E603978_0",
+   "price": 22.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Logroño. Sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 35,
+     "seen": "2026-12-23",
+     "title": "CeX vende: EA Sports FC 26 (Switch)",
+     "url": "https://es.webuy.com/product-detail/?id=5030934125338"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 33.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: el siguiente más barato, con caja",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/juegos/ea-sports-fc26-n-switch/"
+    },
+    {
+     "by": "claude",
+     "kind": "recompra",
+     "ok": true,
+     "price": 8,
+     "seen": "2026-12-23",
+     "title": "CeX te paga en efectivo",
+     "url": "https://es.webuy.com/product-detail/?id=5030934125338"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Con caja se encuentra desde 33,95 €.",
+   "risks": [
+    "Ya ha salido FC 27: este juego baja de precio cada mes.",
+    "Si no se vende, CeX solo paga 8 €.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 22.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/juego-nintendo-switch/ea-sports-fc26-n-switch_CC062_E603978-0_0.jpg?d=large"
+  },
+  "cash-cc077-e517998": {
+   "name": "Nintendo Wii blanca RVL-101",
+   "cat": "Consolas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-wii/consolas/wii-family-mod.-rvl-101/?firstProduct=CC077_E517998_0",
+   "price": 24.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Móstoles. La tienda dice que trae cables y un mando, pero no salen en las fotos. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 40,
+     "seen": "2026-12-23",
+     "title": "CeX vende: Wii blanca sin juego, Rebajada",
+     "url": "https://es.webuy.com/product-detail/?id=SWIIWII0044"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 33.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: la siguiente más barata, con mando",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-wii/consolas/wii-family-mod.-rvl-101/"
+    },
+    {
+     "by": "claude",
+     "kind": "recompra",
+     "ok": true,
+     "price": 17,
+     "seen": "2026-12-23",
+     "title": "CeX te paga en efectivo",
+     "url": "https://es.webuy.com/product-detail/?id=SWIIWII0044"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Hay muchas a la venta desde 33,95 €.",
+   "risks": [
+    "El mando y los cables no se ven en las fotos: pregunta antes. Sin mando no compensa.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 24.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/consola-wii/nintendo-wii-family-mod-rvl-101_CC077_E517998-0_0.jpg?d=large"
+  },
+  "cash-cc087-e276228": {
+   "name": "Inazuma Eleven GO Luz (3DS), solo cartucho",
+   "cat": "Juegos",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-3ds/juegos/inazuma-eleven-go-luz-3ds/?firstProduct=CC087_E276228_0",
+   "price": 18.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Cádiz. Sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 27.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: otro cartucho suelto",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-3ds/juegos/inazuma-eleven-go-luz-3ds/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Con caja van de 22,90 a 46,94 €.",
+   "risks": [
+    "Solo hay otro cartucho suelto con el que comparar.",
+    "Solo hay una unidad: puede venderse antes."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 18.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T17:26:31.000Z",
+   "createdAt": "2026-12-23T16:33:13.000Z",
+   "updatedAt": "2026-12-23T16:33:13.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/juego-3ds/inazuma-eleven-go-luz-3ds_CC087_E276228-0_0.jpg?d=large"
+  }
+ },
+ "pass": {
+  "at": "2026-12-23T17:26:31.000Z",
+  "units": 1611,
+  "cats": 15
+ }
+}
