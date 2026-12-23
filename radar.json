@@ -162,6 +162,159 @@
    "updatedAt": "2026-12-23T17:50:00.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/gafa-de-sol-senora/rayban-erika-rb4171_CC076_E491633-0_0.jpg?d=large"
   },
+  "ef-169051": {
+   "name": "Gran Turismo 7 (PS5), sin carátula",
+   "cat": "Juegos",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/consola/169051-6-6-169863-ps5-gran-turismo-7.html",
+   "price": 19.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Valencia. Disco en una caja sin la carátula original. 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 28.95,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: el más barato de 60",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/ps5/juegos/gran-turismo-7-ps5/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 60 unidades, desde 28,95 €.",
+   "risks": [
+    "Le falta la carátula y los comparados la tienen: se venderá por menos.",
+    "Con envío (7 €) pierdes dinero: solo sirve si lo recoges."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 19.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Valencia"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:30:00.000Z",
+   "createdAt": "2026-12-23T19:30:00.000Z",
+   "updatedAt": "2026-12-23T19:30:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/297359-product_main/6-6-169863-ps5-gran-turismo-7.jpg"
+  },
+  "ef-173764": {
+   "name": "Mafia II (Xbox 360), con caja",
+   "cat": "Juegos",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/xbox-360/173764-9-9-80072-videojuego-xbox-360-mafia-ii.html",
+   "price": 4.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Gandía. Con caja, disco y folleto. La tienda anota «Carátula un poco rota». 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 11.45,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: el más barato de 3",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/xbox-360/juegos/mafia-2-x360/"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 unidades: 11,45 €, 15,95 € y 15,95 €.",
+   "risks": [
+    "Con envío (7 €) pierdes dinero: solo sirve si lo recoges.",
+    "No compensa un viaje solo para esto: cógelo si ya vas a Gandía.",
+    "La carátula está algo rota: pide un poco menos que por uno en buen estado.",
+    "Solo está comparado con una tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 4.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Gandía"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:30:00.000Z",
+   "createdAt": "2026-12-23T19:30:00.000Z",
+   "updatedAt": "2026-12-23T19:30:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/312233-product_main/9-9-80072-videojuego-xbox-360-mafia-ii.jpg"
+  },
+  "ef-337662": {
+   "name": "The Last of Us Parte II (PS4), completo",
+   "cat": "Juegos",
+   "platform": "EnEfectivo",
+   "url": "https://www.enefectivo.es/ps4/337662-9-9-82522-videojuego-ps4-the-last-of-us-parte-ii.html",
+   "price": 12.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda EnEfectivo de Gandía. En las fotos se ven la caja española y los dos discos. La tienda anota «Uso normal». 1 año de garantía. Recogida en la tienda.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 18,
+     "seen": "2026-12-23",
+     "title": "CeX vende: The Last of Us Parte II (PS4, 2 discos)",
+     "url": "https://es.webuy.com/product-detail/?id=711719330806"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 21.45,
+     "seen": "2026-12-23",
+     "title": "Cash Converters: el más barato de 74",
+     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/ps4/juegos/the-last-of-us-parte-ii-ps4/"
+    },
+    {
+     "by": "claude",
+     "kind": "recompra",
+     "ok": true,
+     "price": 7,
+     "seen": "2026-12-23",
+     "title": "CeX te paga en efectivo",
+     "url": "https://es.webuy.com/product-detail/?id=711719330806"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 74 unidades, desde 21,45 €.",
+   "risks": [
+    "Con envío (11,75 €) pierdes dinero: solo sirve si lo recoges.",
+    "No compensa un viaje solo para esto: cógelo si ya vas a Gandía.",
+    "Hay muchas unidades a la venta, así que puede tardar en venderse."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 12.9,
+   "confirmed": true,
+   "from": "tienda",
+   "pick": [
+    "Gandía"
+   ],
+   "seen": "2026-12-23",
+   "checkedAt": "2026-12-23T19:30:00.000Z",
+   "createdAt": "2026-12-23T19:30:00.000Z",
+   "updatedAt": "2026-12-23T19:30:00.000Z",
+   "photoUrl": "https://www.enefectivo.es/338671-product_main/9-9-82522-videojuego-ps4-the-last-of-us-parte-ii.jpg"
+  },
   "cash-cc010-e734567": {
    "name": "Animal Crossing: Let’s Go to the City (Wii Selects)",
    "cat": "Juegos",
