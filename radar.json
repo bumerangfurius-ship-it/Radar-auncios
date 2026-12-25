@@ -33,6 +33,168 @@
    "updatedAt": "2026-12-23T17:50:00.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/ropa-futbol/castore-camiseta_CC002_E887452-0_0.jpg?d=large"
   },
+  "cash-cc003-e759498": {
+   "name": "Llave de impacto Makita TW0350, 1/2\"",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC003_E759498_0.html",
+   "price": 68.53,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Con cable y enchufe a la vista. Carcasa con marcas de trabajo. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 130.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC033_E10573174_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 140.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC009_E862510_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 355.68,
+     "seen": "2026-12-25",
+     "title": "Klium: nueva, con maletín",
+     "url": "https://www.klium.nl/en/makita-tw0350j-impact-spanner-400w-with-1-2-connection-350nm-in-makpac-142894"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 130,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Es para taller: hay menos compradores que para un taladro.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 68.53,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/atornillador-electrico/makita-tw0350_CC003_E759498-0_0.jpg?d=large"
+  },
+  "cash-cc003-e779135": {
+   "name": "Sierra de calar Bosch PST 750 PE",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC003_E779135_0.html",
+   "price": 28.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Con cable. Se ve usada pero entera. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valencia: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC046_E624472_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Alicante: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC041_E736794_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 51,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Modelo descatalogado.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 28.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/sierra-calar/bosch-pst-750-pe_CC003_E779135-0_0.jpg?d=large"
+  },
+  "cash-cc003-e779319": {
+   "name": "Reloj Viceroy 46923, bicolor",
+   "cat": "Relojes",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC003_E779319_0.html",
+   "price": 33.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Correa y caja en acero y dorado. Sin estuche. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sabadell: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC008_E1220830_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 55.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Zaragoza: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC052_E724017_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 51,95 €.",
+   "risks": [
+    "Comprueba que funciona y que el dorado no está gastado.",
+    "Puede necesitar pila.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 33.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/reloj-pulsera-caballero/viceroy-46923_CC003_E779319-0_0.jpg?d=large"
+  },
   "cash-cc009-e866993": {
    "name": "Ray-Ban Aviator RB3025, gris degradado",
    "cat": "Gafas",
@@ -119,6 +281,579 @@
    "updatedAt": "2026-12-23T17:50:00.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/gafas-de-sol-caballero-unisex/rayban-rb3016_CC009_E866998-0_0.jpg?d=large"
   },
+  "cash-cc013-e1046745": {
+   "name": "Reloj Tissot Chrono XL T116617A, negro",
+   "cat": "Relojes",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC013_E1046745_0.html",
+   "price": 126.85,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Barcelona. Correa de piel negra. Sin caja ni papeles en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 244.94,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Granada: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC097_E69782_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 263.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Vitoria: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC055_E754277_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 334.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC032_E13282539_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 244,94 €.",
+   "risks": [
+    "Hace falta bastante dinero y puede tardar en venderse.",
+    "Sin caja ni papeles el comprador pedirá rebaja: guarda la factura de la tienda.",
+    "Comprueba que los tres contadores funcionan.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 126.85,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/reloj-pulsera-caballero/tissot-chrono-xl-t116617a_CC013_E1046745-0_0.jpg?d=large"
+  },
+  "cash-cc018-e1207432": {
+   "name": "Reloj Lotus 15314, esfera roja",
+   "cat": "Relojes",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC018_E1207432_0.html",
+   "price": 23.94,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Málaga. Correa de acero original. La caja tiene roces. Sin estuche. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 46.9,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Albacete: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC027_E575846_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 55.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Cartagena: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC063_E734281_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 74.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Palma de Mallorca: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC031_E15168460_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 46,9 €.",
+   "risks": [
+    "La caja está más rozada que en los otros.",
+    "Comprueba que funciona; puede necesitar pila.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 23.94,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/reloj-pulsera-caballero/lotus-15314_CC018_E1207432-0_0.jpg?d=large"
+  },
+  "cash-cc021-e840387": {
+   "name": "Guitarra acústica Squier SA-105",
+   "cat": "Música",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC021_E840387_0.html",
+   "price": 51.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Barcelona. Con las cuerdas puestas. Sin funda en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 88.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC045_E554488_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 88.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Málaga: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC044_E597941_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 88,95 €.",
+   "risks": [
+    "Abulta: mejor venderla en mano.",
+    "Mira que el mástil esté recto y la parte de atrás no tenga golpes.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 51.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/guitarra-acustica/squier-sa-105_CC021_E840387-0_0.jpg?d=large"
+  },
+  "cash-cc049-e729430": {
+   "name": "Fresadora Bosch POF 1200 AE",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC049_E729430_0.html",
+   "price": 27.85,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Sabadell. Con cable y una fresa puesta. La base está rayada. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 45.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sabadell: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC008_E1215266_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 64.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Palma de Mallorca: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC031_E15166922_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 64.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Palma de Mallorca: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC031_E15166720_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 112.99,
+     "seen": "2026-12-25",
+     "title": "Bricoinn, visto en Kelkoo: nueva",
+     "url": "https://www.kelkoo.es/gtin/03165140451628"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 5 más del mismo modelo, desde 45,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "La base está más rayada que en las otras.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 27.85,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/fresadora/bosch-pof-1200-ae_CC049_E729430-0_0.jpg?d=large"
+  },
+  "cash-cc052-e710341": {
+   "name": "Sierra circular HiKOKI C9U3, 235 mm",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC052_E710341_0.html",
+   "price": 86.04,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Zaragoza. Con disco y cable. Buen aspecto en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 131.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valladolid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC036_E660367_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 136.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Murcia: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC051_E582481_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 148.65,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Santa Coloma  de Gramanet: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC069_E416384_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 131,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Pesa mucho: mejor venderla en mano.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 86.04,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/sierra-circular/hikoki-c9u3_CC052_E710341-0_0.jpg?d=large"
+  },
+  "cash-cc062-e609979": {
+   "name": "Walkie-talkie Kenwood TK-3501, en su caja",
+   "cat": "Sonido",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC062_E609979_0.html",
+   "price": 55.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Logroño. Una unidad, con su caja y accesorios. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 94.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/PT006_E349524_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 94.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/PT006_E349525_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 94.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/PT006_E349523_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 94,95 €.",
+   "risks": [
+    "Es uno solo y muchos compradores buscan parejas.",
+    "Comprueba que trae batería y cargador.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 55.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/walkie-talkie/kenwood-tk-3501_CC062_E609979-0_0.jpg?d=large"
+  },
+  "cash-cc062-e618310": {
+   "name": "Reloj Lotus 15746 multifunción",
+   "cat": "Relojes",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC062_E618310_0.html",
+   "price": 29.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Logroño. Correa de piel clara, manchada. Sin estuche. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 90.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC001_E1819482_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 94.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Murcia: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC023_E950617_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 90,95 €.",
+   "risks": [
+    "Los otros dos están casi nuevos: este se venderá por menos de lo calculado.",
+    "Necesita una correa nueva (unos 10 €).",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 29.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/reloj-pulsera-caballero/lotus-15746_CC062_E618310-0_0.jpg?d=large"
+  },
+  "cash-cc063-e717614": {
+   "name": "Minisierra circular Einhell TC-CS 860",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC063_E717614_0.html",
+   "price": 20.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Cartagena. Con disco puesto y cable entero. No se ve maletín. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 55.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valencia: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC050_E576546_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 55.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Cartagena: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC063_E740402_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 55,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Sin maletín: una de las iguales de 55,95 € sí lo lleva.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 20.9,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/sierra-circular/einhell-tc-cs-860_CC063_E717614-0_0.jpg?d=large"
+  },
+  "cash-cc063-e724131": {
+   "name": "Multiherramienta Bosch PMF 250 CES",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC063_E724131_0.html",
+   "price": 30.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "Tienda de Cartagena. Con cable y base de lijar puesta. Sin maletín ni accesorios. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC045_E550057_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 89.94,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Málaga: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC018_E1213208_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 68,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "La más cara de las iguales lleva maletín y accesorios; esta no.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 30.9,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/lijadora-banda/bosch-pmf-250-ces_CC063_E724131-0_0.jpg?d=large"
+  },
+  "cash-cc076-e478178": {
+   "name": "Sierra de calar Bosch PST 800 PEL",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC076_E478178_0.html",
+   "price": 34.35,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Palma de Mallorca. Con cable y hoja puesta. Marcas de uso normales. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valencia: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC046_E626224_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 56.9,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Albacete: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC027_E576738_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 121.32,
+     "seen": "2026-12-25",
+     "title": "PcComponentes: nueva",
+     "url": "https://www.pccomponentes.com/bosch-pst-800-pel-sierra-de-calar-530w"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 51,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 34.35,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/sierra-calar/bosch-pst-800-pel_CC076_E478178-0_0.jpg?d=large"
+  },
   "cash-cc076-e491633": {
    "name": "Ray-Ban Erika RB4171, transparente y marrón",
    "cat": "Gafas",
@@ -161,6 +896,117 @@
    "createdAt": "2026-12-23T17:50:00.000Z",
    "updatedAt": "2026-12-23T17:50:00.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/gafa-de-sol-senora/rayban-erika-rb4171_CC076_E491633-0_0.jpg?d=large"
+  },
+  "cash-cc097-e69915": {
+   "name": "Reloj Lotus 18801 híbrido, azul y dorado",
+   "cat": "Relojes",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC097_E69915_0.html",
+   "price": 85.94,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Granada. Correa de acero bicolor. Sin estuche. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 130.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sevilla: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC029_E699782_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 206.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Zaragoza: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC052_E724518_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 130,95 €.",
+   "risks": [
+    "Es un modelo conectado: comprueba que enlaza con un móvil.",
+    "Hay pocos iguales a la venta para comparar.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 85.94,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/reloj-pulsera-caballero/lotus-18801_CC097_E69915-0_0.jpg?d=large"
+  },
+  "cash-pt002-e797219": {
+   "name": "Auriculares JBL Live 770NC",
+   "cat": "Sonido",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/PT002_E797219_0.html",
+   "price": 45.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Bueno",
+   "desc": "La ficha no dice en qué tienda está. Plegables, negros. Sin cable ni caja en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 79.9,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Jerez de la Frontera: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/jbl/live-770nc/?firstProduct=CC071_E477817_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 88.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/jbl/live-770nc/?firstProduct=CC033_E10572428_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 94.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters San Sebastián: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/jbl/live-770nc/?firstProduct=CC016_E740987_0"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 7 más del mismo modelo, desde 79,9 €.",
+   "risks": [
+    "El precio de nuevos cambia mucho: míralo en internet antes de comprar.",
+    "Comprueba que cargan y conectan por Bluetooth.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 45.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/diadema/jbl-live-770nc_PT002_E797219-0_0.jpg?d=large"
   },
   "sp-20": {
    "name": "Mini PC HP EliteDesk 800 G5 (i5-9500, 16 GB, 256 GB)",
@@ -643,6 +1489,186 @@
    "updatedAt": "2026-12-23T16:33:13.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/juego-wii/animal-crossing-lets-go-to-the-city-selects-wii_CC010_E734567-0_0.jpg?d=large"
   },
+  "cash-cc012-e901439": {
+   "name": "Amoladora Milwaukee AG 800-115 E",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/milwaukee/ag-800-115-e/?firstProduct=CC012_E901439_0",
+   "price": 29.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Badalona. Con protección y tuercas. No se ve la empuñadura lateral. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/milwaukee/ag-800-115-e/?firstProduct=CC009_E864445_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Santa Coloma  de Gramanet: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/milwaukee/ag-800-115-e/?firstProduct=CC069_E418203_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 100.28,
+     "seen": "2026-12-25",
+     "title": "Klium: nueva",
+     "url": "https://www.klium.com/en/milwaukee-ag-800-115-e-angle-grinder-800w-4933451210-119307"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 51,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Falta la empuñadura lateral en las fotos: pregunta por ella.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 29.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/radial/milwaukee-ag-800-115-e_CC012_E901439-0_0.jpg?d=large"
+  },
+  "cash-cc023-e946457": {
+   "name": "Atornillador de impacto Makita DTD153 con batería y cargador",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/dtd153/?firstProduct=CC023_E946457_0",
+   "price": 66.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Murcia. Incluye batería y cargador. La carcasa está muy gastada, con la pegatina casi borrada. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 130.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valladolid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/dtd153/?firstProduct=CC036_E668155_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 130.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Albacete: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC027_E575031_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 124.9,
+     "seen": "2026-12-25",
+     "title": "Coolblue Alemania: nuevo, sin batería (agotado)",
+     "url": "https://www.coolblue.de/en/product/901405/makita-dtd153z-without-battery.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 130,95 €.",
+   "risks": [
+    "Está muy usado: cuenta con vender por debajo de los otros.",
+    "Prueba la batería y el cargador en la tienda.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 66.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/taladro-a-bateria/makita-dtd153_CC023_E946457-0_0.jpg?d=large"
+  },
+  "cash-cc023-e953122": {
+   "name": "Amoladora Metabo W 750-115",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/metabo/w750-115/?firstProduct=CC023_E953122_0",
+   "price": 21.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Murcia. Modelo antiguo. No se ven la protección ni la empuñadura, y la placa está gastada. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 41.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/metabo/w750-115/?firstProduct=CC003_E777275_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 78.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valencia: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/metabo/w750-115/?firstProduct=CC005_E996621_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 63.79,
+     "seen": "2026-12-25",
+     "title": "Galaxus Alemania: nueva, modelo actual",
+     "url": "https://www.galaxus.de/en/s4/product/metabo-angle-grinder-115-mm-angle-grinders-13300042"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 41,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Sin protección del disco a la vista: no la vendas como completa.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 21.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/radial/metabo-w750-115_CC023_E953122-0_0.jpg?d=large"
+  },
   "cash-cc027-e574161": {
    "name": "Pokémon Diamante (DS), solo cartucho",
    "cat": "Juegos",
@@ -797,65 +1823,307 @@
    "updatedAt": "2026-12-23T22:27:30.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/mando-xbox-series/microsoft-qat-00002-carbon-black_CC042_E747608-0_0.jpg?d=large"
   },
-  "cash-cc057-e415769": {
-   "name": "Inazuma Eleven (DS), solo cartucho",
-   "cat": "Juegos",
+  "cash-cc042-e751992": {
+   "name": "Amoladora Makita DGA504 18 V con batería",
+   "cat": "Herramientas",
    "platform": "Cash Converters",
-   "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/?firstProduct=CC057_E415769_0",
-   "price": 14.8,
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/makita/dga504/?firstProduct=CC042_E751992_0",
+   "price": 94.9,
    "ship": 0,
    "units": 1,
-   "cond": "Bueno",
-   "desc": "Tienda de Madrid. Cartucho español, sin caja. 3 años de garantía y 14 días para devolver. Recogida gratis en tu tienda Cash Converters. A domicilio, el envío no está incluido por ser menos de 50 €.",
+   "cond": "Usado",
+   "desc": "Tienda de Sevilla. Incluye una batería Makita BL de 18 V y las tuercas. Sin cargador ni empuñadura en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
    "comps": [
     {
      "by": "claude",
      "kind": "tienda",
      "ok": true,
-     "price": 15.95,
-     "seen": "2026-12-24",
-     "title": "Cash Converters: el siguiente cartucho suelto más barato",
-     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/"
+     "price": 190.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/makita/dga504/?firstProduct=CF001_E59543_0"
     },
     {
      "by": "claude",
-     "kind": "tienda",
+     "kind": "nuevo",
      "ok": true,
-     "price": 16.95,
-     "seen": "2026-12-24",
-     "title": "Cash Converters: otro cartucho suelto",
-     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/"
-    },
-    {
-     "by": "claude",
-     "kind": "tienda",
-     "ok": true,
-     "price": 18.95,
-     "seen": "2026-12-24",
-     "title": "Cash Converters: otro cartucho suelto",
-     "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-ds/juegos/inazuma-eleven-nds/"
+     "price": 145.41,
+     "seen": "2026-12-25",
+     "title": "Leroy Merlin: nueva, sin batería",
+     "url": "https://www.leroymerlin.es/productos/amoladora-sin-cable-makita-dga504z-18v-disco-de-125mm-sin-bateria-y-cargador-80126509.html"
     }
    ],
    "times": [],
    "demand": "",
    "demandWhy": "",
-   "competition": "Los demás cartuchos sueltos van de 15,95 a 26,95 €.",
+   "competition": "Cash Converters tiene 8 más del mismo modelo, desde 190,95 €.",
    "risks": [
-    "Hay otros tres cartuchos entre 15,95 y 18,95 €: compiten contigo.",
-    "La ganancia son pocos euros: el envío a domicilio se la come.",
-    "Solo hay una unidad: puede venderse antes."
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Nueva cuesta unos 145 € sin batería: los precios de otras usadas en Cash Converters (más de 190 €) no son realistas.",
+    "Pregunta cuánto aguanta la batería.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
    ],
    "risk": "",
    "fee": 0,
    "sellShip": 0,
-   "found": 14.8,
+   "found": 94.9,
    "confirmed": true,
    "from": "tienda",
    "seen": "2026-12-25",
-   "checkedAt": "2026-12-25T17:25:50.000Z",
-   "createdAt": "2026-12-23T16:33:13.000Z",
-   "updatedAt": "2026-12-24T17:27:32.000Z",
-   "photoUrl": "https://images.cashconverters.es/productslive/juego-nintendo-ds/inazuma-eleven-nds_CC057_E415769-0_0.jpg?d=large"
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/radial/makita-dga504_CC042_E751992-0_0.jpg?d=large"
+  },
+  "cash-cc044-e595046": {
+   "name": "Martillo perforador Makita HR2020",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-electrico/makita/hr2020/?firstProduct=CC044_E595046_0",
+   "price": 56.9,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Málaga. Con restos de pintura y desgaste. Sin maletín ni empuñadura en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 99.94,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sevilla: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC029_E705484_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 100.8,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC003_E774696_0.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 99,94 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Está más usado que los otros dos y es un modelo antiguo.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 56.9,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/taladro-electrico/makita-hr2020_CC044_E595046-0_0.jpg?d=large"
+  },
+  "cash-cc044-e598551": {
+   "name": "Auriculares Sony WF-C710N, rosa",
+   "cat": "Sonido",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/in-ear/sony/wf-c710n/?firstProduct=CC044_E598551_0",
+   "price": 29.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Málaga. Los dos auriculares y el estuche. Las almohadillas están manchadas. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 51.05,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/in-ear/sony/wf-c710n/?firstProduct=CC013_E1047548_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/in-ear/sony/wf-c710n/?firstProduct=PT006_E349002_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/in-ear/sony/wf-c710n/?firstProduct=PT006_E349003_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 69,
+     "seen": "2026-12-25",
+     "title": "MediaMarkt: nuevos",
+     "url": "https://www.mediamarkt.es/es/product/_auriculares-true-wireless-sony-wfc710np-cancelacion-de-ruido-noise-cancelling-estuche-carga-rapida-40h-inalambricos-anc-bluetooth-rosa-1596264.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 4 más del mismo modelo, desde 51,05 €.",
+   "risks": [
+    "Cambia las almohadillas antes de venderlos (unos pocos euros).",
+    "Nuevos cuestan 69 €: no pidas más de 40 o 45 €.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 29.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/in-ear/sony-wf-c710n_CC044_E598551-0_0.jpg?d=large"
+  },
+  "cash-cc051-e580242": {
+   "name": "Taladro Makita DF347D 14,4 V con batería y cargador",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/df347d/?firstProduct=CC051_E580242_0",
+   "price": 42.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Murcia. Incluye una batería y el cargador. El portabrocas tiene óxido. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sabadell: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/df347d/?firstProduct=CC049_E737157_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Murcia: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/df347d/?firstProduct=CC023_E952200_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 78.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Vitoria: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-a-bateria/makita/df347d/?firstProduct=CC055_E733543_3"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 95.55,
+     "seen": "2026-12-25",
+     "title": "Oferta antigua en Amazon: nuevo con dos baterías",
+     "url": "https://www.compradiccion.com/herramientas/el-taladro-atornillador-makita-df347dwe-puede-ser-tuyo-por-solo-95-55-euros-en-amazon"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 4 más del mismo modelo, desde 68,95 €.",
+   "risks": [
+    "Prueba la batería en la tienda: está usada.",
+    "El precio de nuevo es de una oferta antigua.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 42.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/taladro-a-bateria/makita-df347d_CC051_E580242-0_0.jpg?d=large"
+  },
+  "cash-cc057-e414062": {
+   "name": "Amoladora grande HiKOKI G23SW2, 230 mm",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/hikoki/g23sw2/?firstProduct=CC057_E414062_0",
+   "price": 41.35,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Con protección, empuñadura y disco. Muy usada, con óxido en la protección. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 64.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Badalona: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/hikoki/g23sw2/?firstProduct=CC012_E905923_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 64.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Valencia: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/amoladora/radial/hikoki/g23sw2/?firstProduct=CC046_E622408_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 118.55,
+     "seen": "2026-12-25",
+     "title": "Kelkoo: nueva",
+     "url": "https://www.kelkoo.es/gtin/04966376277032"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 64,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Es la más gastada de las tres iguales.",
+    "Pesa más de 5 kg: mejor venderla en mano.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 41.35,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/radial/hikoki-g23sw2_CC057_E414062-0_0.jpg?d=large"
   },
   "cash-cc057-e422228": {
    "name": "Nintendo 3DS negra",
@@ -977,6 +2245,66 @@
    "updatedAt": "2026-12-23T16:33:13.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/juego-nintendo-switch/ea-sports-fc26-n-switch_CC062_E603978-0_0.jpg?d=large"
   },
+  "cash-cc069-e417294": {
+   "name": "Taladro Black+Decker KR703K",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-electrico/blackanddecker/kr703k/?firstProduct=CC069_E417294_0",
+   "price": 25.7,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Santa Coloma de Gramanet. Con cable. La carcasa y la etiqueta están rozadas. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 45.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Mataró: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-electrico/blackanddecker/kr703k/?firstProduct=CC072_E448694_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 77.45,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-electrico/blackanddecker/kr703k/?firstProduct=CC010_E738608_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 78.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/bricolaje/herramientas-electricas/taladro/taladro-electrico/blackanddecker/kr703k/?firstProduct=CC021_E834576_0"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 45,95 €.",
+   "risks": [
+    "Pruébala al recogerla: que arranque, no vibre y no eche chispas.",
+    "Hay otro igual por 45,95 €: no pidas más.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 25.7,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/taladro-electrico/black-and-decker-kr703k_CC069_E417294-0_0.jpg?d=large"
+  },
   "cash-cc077-e517998": {
    "name": "Nintendo Wii blanca RVL-101",
    "cat": "Consolas",
@@ -1076,11 +2404,140 @@
    "createdAt": "2026-12-23T16:33:13.000Z",
    "updatedAt": "2026-12-23T16:33:13.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/juego-3ds/inazuma-eleven-go-luz-3ds_CC087_E276228-0_0.jpg?d=large"
+  },
+  "cash-cc098-e42101": {
+   "name": "Altavoz de reuniones Jabra Speak 510",
+   "cat": "Sonido",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/sonido/reproductor-portatil/accesorios-mp3-y-mp4/altavoz-portatil-bluetooth/jabra/speak-510/?firstProduct=CC098_E42101_0",
+   "price": 30.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Madrid. Con funda y cable USB. Buen aspecto en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 61.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Alicante: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/reproductor-portatil/accesorios-mp3-y-mp4/altavoz-portatil-bluetooth/jabra/speak-510/?firstProduct=CC041_E733400_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 68.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Sabadell: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/reproductor-portatil/accesorios-mp3-y-mp4/altavoz-portatil-bluetooth/jabra/speak-510/?firstProduct=CC008_E1222558_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 152.99,
+     "seen": "2026-12-25",
+     "title": "PcComponentes: nuevo (sin fecha de entrada)",
+     "url": "https://www.pccomponentes.com/jabra-speak-510-altavoz-portatil-negro"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, desde 61,95 €.",
+   "risks": [
+    "Pregunta cuánto dura la batería.",
+    "Se vende sobre todo a quien trabaja desde casa: puede tardar.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 30.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/altavoz-portatil-bluetooth/jabra-speak-510_CC098_E42101-0_0.jpg?d=large"
+  },
+  "cash-cc102-e11106": {
+   "name": "Auriculares con micro Logitech H390 USB",
+   "cat": "Sonido",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/logitech/h390/?firstProduct=CC102_E11106_0",
+   "price": 7.95,
+   "ship": 0,
+   "units": 1,
+   "cond": "Perfecto",
+   "desc": "Tienda de A Coruña. Completos, con cable y micro. Buen aspecto en las fotos. Recogida gratis en tu tienda Cash Converters; a domicilio, el envío no está incluido.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 15.95,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Barcelona: igual, usado",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/logitech/h390/?firstProduct=CC001_E1823092_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 18.15,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Madrid: igual, bueno",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/logitech/h390/?firstProduct=CC002_E882557_0"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 21.94,
+     "seen": "2026-12-25",
+     "title": "Cash Converters Granada: igual, perfecto",
+     "url": "https://www.cashconverters.es/es/es/comprar/sonido/auricular/diadema/logitech/h390/?firstProduct=CC097_E71965_0"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 29.99,
+     "seen": "2026-12-25",
+     "title": "PcComponentes: nuevos",
+     "url": "https://www.pccomponentes.com/logitech-h390-auriculares-usb-con-microfono-negros"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 3 más del mismo modelo, desde 15,95 €.",
+   "risks": [
+    "El beneficio es pequeño: compensa si recoges más cosas a la vez.",
+    "Nuevos cuestan 30 €: no pidas más de 15 €.",
+    "No hay ventas reales con las que comparar, solo precios de tienda."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 7.95,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-25",
+   "checkedAt": "2026-12-25T19:25:29.000Z",
+   "createdAt": "2026-12-25T19:25:29.000Z",
+   "updatedAt": "2026-12-25T19:25:29.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/diadema/logitech-h390_CC102_E11106-0_0.jpg?d=large"
   }
  },
  "pass": {
-  "at": "2026-12-25T17:25:50.000Z",
-  "units": 2456,
-  "cats": 23
+  "at": "2026-12-25T19:44:07.000Z",
+  "units": 24827,
+  "cats": 40
  }
 }
