@@ -293,6 +293,68 @@
    "updatedAt": "2026-12-27T02:35:47.000Z",
    "photoUrl": "https://images.cashconverters.es/productslive/guitarra-acustica/squier-sa-105_CC021_E840387-0_0.jpg?d=large"
   },
+  "cash-cc029-e701961": {
+   "name": "Martillo perforador Makita HR2410, 680 W",
+   "cat": "Herramientas",
+   "platform": "Cash Converters",
+   "url": "https://www.cashconverters.es/es/es/segunda-mano/CC029_E701961_0.html",
+   "price": 50.35,
+   "ship": 0,
+   "units": 1,
+   "cond": "Usado",
+   "desc": "Tienda de Sevilla. Con señales de uso, la placa rozada y sin empuñadura lateral ni maletín en las fotos. El envío suele ser gratis desde 50 €.",
+   "comps": [
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 78.95,
+     "seen": "2026-12-27",
+     "title": "Cash Converters Alcorcón: igual, usado y sin empuñadura",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC048_E589899_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "tienda",
+     "ok": true,
+     "price": 105.25,
+     "seen": "2026-12-27",
+     "title": "Cash Converters Barcelona: igual, con empuñadura, bueno",
+     "url": "https://www.cashconverters.es/es/es/segunda-mano/CC013_E1051847_0.html"
+    },
+    {
+     "by": "claude",
+     "kind": "nuevo",
+     "ok": true,
+     "price": 163,
+     "seen": "2026-12-27",
+     "title": "Leroy Merlin: Makita HR2470 nuevo, un modelo más moderno",
+     "url": "https://www.leroymerlin.es/productos/martillo-perforador-makita-780w-2-4j-82556825.html"
+    }
+   ],
+   "times": [],
+   "demand": "",
+   "demandWhy": "",
+   "competition": "Cash Converters tiene 2 más del mismo modelo, por 78,95 y 105,25 €.",
+   "risks": [
+    "Es un modelo antiguo: la placa parece indicar 1996.",
+    "No lleva la empuñadura lateral.",
+    "Pruébalo al recibirlo: que percuta, gire y no eche chispas.",
+    "No hay ventas reales con las que comparar, solo precios de tienda.",
+    "Está rebajado por la promoción de Reyes de Cash Converters: el precio puede subir en cualquier momento."
+   ],
+   "risk": "",
+   "fee": 0,
+   "sellShip": 0,
+   "found": 50.35,
+   "confirmed": true,
+   "from": "tienda",
+   "seen": "2026-12-27",
+   "checkedAt": "2026-12-27T07:34:41.000Z",
+   "createdAt": "2026-12-27T07:34:41.000Z",
+   "updatedAt": "2026-12-27T07:34:41.000Z",
+   "photoUrl": "https://images.cashconverters.es/productslive/martillo-electrico/makita-hr2410_CC029_E701961-0_0.jpg?d=large"
+  },
   "cash-cc049-e729430": {
    "name": "Fresadora Bosch POF 1200 AE",
    "cat": "Herramientas",
